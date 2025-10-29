@@ -1,0 +1,41 @@
+{
+  "name": "web3-qa-hardhat-example",
+  "version": "1.0.0",
+  "description": "Repositorio de inicio para QA en Web3 con Hardhat",
+  "keywords": [
+    "web3",
+    "hardhat",
+    "qa",
+    "testing",
+    "unit",
+    "testing"
+  ],
+  "homepage": "https://github.com/BugMentor/web3-qa-hardhat-example#readme",
+  "bugs": {
+    "url": "https://github.com/BugMentor/web3-qa-hardhat-example/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BugMentor/web3-qa-hardhat-example.git"
+  },
+  "license": "MIT",
+  "author": "Ing. Matías J. Magni",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "hardhat": "^2.22.0",
+    "ethers": "^6.4.0",
+    "chai": "^4.2.0",
+    "typescript": "^5.0.4",
+    "ts-node": "^10.9.1",
+    "@types/node": "^18.15.11",
+    "@types/mocha": "^10.0.1",
+    "@types/chai": "^4.3.5"
+  }
+}
