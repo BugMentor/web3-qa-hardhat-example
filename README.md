@@ -122,9 +122,9 @@ This project is prepared for **Synpress** (Cypress + Metamask integration). To p
 | Directory/File      | Purpose                                                                       |
 | ------------------- | ----------------------------------------------------------------------------- |
 | `contracts/`        | Contains the Solidity Smart Contract source files (`Counter.sol`).            |
-| `test/`             | **QA Core:** Contains the TypeScript unit test files (`Counter.test.ts`).     |
+| `test/`             | QA Core: Contains the TypeScript unit test files (`Counter.test.ts`).         |
 | `artifacts/`        | Generated files (ABI, bytecode) after compilation (ignored by Git).           |
-| `typechain-types/`  | **Generated:** TypeScript interfaces for strong typing (ignored by Git).      |
+| `typechain-types/`  | Generated: TypeScript interfaces for strong typing (ignored by Git).          |
 | `hardhat.config.ts` | Hardhat configuration, defining Solidity version and network settings.        |
 | `tsconfig.json`     | TypeScript configuration file.                                                |
 | `.gitignore`        | Ensures that generated files, private keys, and dependencies are not tracked. |
