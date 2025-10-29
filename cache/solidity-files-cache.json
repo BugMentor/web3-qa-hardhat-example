@@ -36,6 +36,42 @@
       "artifacts": [
         "Counter"
       ]
+    },
+    "C:\\Users\\matias.magni2\\Documents\\dev\\mine\\web3-qa-hardhat-example\\contracts\\StakingCounter.sol": {
+      "lastModificationDate": 1761756942944,
+      "contentHash": "3b597d8506cd97801a76b334e9a5e79d",
+      "sourceName": "contracts/StakingCounter.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "StakingCounter"
+      ]
     }
   }
 }
